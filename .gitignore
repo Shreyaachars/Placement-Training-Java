@@ -1,0 +1,10 @@
+target/
+*.class
+.vscode/
+.idea/
+*.log
+
+.sf/
+
+LOgs.doc
+feedback.dat
