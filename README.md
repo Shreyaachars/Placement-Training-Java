@@ -1,128 +1,67 @@
-\# Java Placement Training
-
-
-
-Welcome to my Java Placement Training repository!
-
-
-
-This repository contains my Java programming practice, LeetCode solutions, Data Structures and Algorithms, and Maven-based projects.
-
-
-
-\## Topics Covered
-
-
-
-\- Core Java
-
-\- Object-Oriented Programming
-
-\- Data Structures and Algorithms
-
-\- LeetCode Problem Solving
-
-\- Java Collections
-
-\- Lambda Expressions and Streams
-
-\- Recursion and Dynamic Programming
-
-\- File Handling
-
-\- Multithreading
-
-\- Maven Projects
-
-
-
-\## Projects and Practice
-
-
-
-\### 1. LeetCode and DSA
-
-
-
-Java solutions covering:
-
-\- Arrays and Strings
-
-\- Binary Search
-
-\- Sliding Window
-
-\- Dynamic Programming
-
-\- Greedy Algorithms
-
-\- Sorting and Searching
-
-\- Recursion
-
-
-
-\### 2. Core Java
-
-
-
-Programs demonstrating:
-
-\- Inheritance and Polymorphism
-
-\- Generics and Collections
-
-\- Lambda Expressions
-
-\- Functional Interfaces
-
-\- Streams and Method References
-
-\- File Handling
-
-\- Multithreading
-
-
-
-\### 3. Maven Projects
-
-
-
-\- Patient CRUD Application
-
-\- Loan Application Management
-
-
-
-\## Technologies Used
-
-
-
-\- Java
-
-\- Maven
-
-\- Visual Studio Code
-
-\- Git
-
-\- GitHub
-
-\- LeetCode
-
-
-
-\## Objective
-
-
-
-To strengthen Java programming fundamentals, improve problem-solving abilities, and prepare for technical placement interviews.
-
-
-
-\---
-
-
-
-\*Learning, practising, and improving one program at a time.\*
-
+# Java | Placement Preparation
+
+A collection of Java programs, Data Structures and Algorithms, LeetCode solutions, and hands-on projects developed during my placement training.
+
+## 📂 Repository Structure
+
+```text
+Placement-Training-Java/
+│
+├── LeetCode/
+│   ├── Carfleet.java
+│   ├── GasStation.java
+│   ├── ClimbViaDp.java
+│   ├── WordBreak.java
+│   └── ...
+│
+├── LoanApplicationManagement/
+│   ├── LoanDemo.java
+│   ├── LoanRemote.java
+│   └── LoanService.java
+│
+├── MAVEN_project/
+│   └── patient-crud/
+│       ├── src/
+│       └── pom.xml
+│
+├── Java Practice Programs/
+│   ├── Core Java
+│   ├── Collections
+│   ├── Streams & Lambda
+│   ├── File Handling
+│   └── Multithreading
+│
+└── README.md
+```
+
+## 💻 What's Inside?
+
+| Category | Description |
+|---|---|
+| LeetCode | Coding challenges and problem-solving |
+| DSA | Arrays, strings, recursion, searching and sorting |
+| Dynamic Programming | LCS, LIS, Coin Change, Climbing Stairs |
+| Core Java | OOP, inheritance, generics and collections |
+| Java 8 Features | Streams, lambda expressions and method references |
+| File Handling | Reading and writing files |
+| Multithreading | Thread lifecycle and execution |
+| Maven | Patient CRUD application |
+| Mini Projects | Loan Application Management |
+
+## 🛠️ Tech Stack
+
+- **Language:** Java
+- **Build Tool:** Apache Maven
+- **IDE:** Visual Studio Code
+- **Version Control:** Git & GitHub
+- **Practice Platform:** LeetCode
+
+## 🎯 Purpose
+
+This repository documents my coding practice and technical learning journey as I prepare for software engineering placements.
+
+It serves as a collection of solutions, experiments, and projects that help me strengthen my Java fundamentals and problem-solving skills.
+
+---
+
+⭐ *Consistent practice. Better logic. Stronger fundamentals.*
